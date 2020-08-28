@@ -21,7 +21,7 @@ Each media has the following categories:
   * Top Rated
   * On The Air
   * Airing Today
-  * Latest
+  * Latest (just a single medium)
 * People
   * Popular
   * Latest
