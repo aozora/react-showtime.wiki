@@ -2,7 +2,7 @@
 
 1. [Thumbnail to Full Width Image Animation ](https://tympanus.net/Development/ThumbFullTransition/)
 
-1. [AppStore like Cards list] (https://ecgc2.codesandbox.io/) 
+1. [AppStore like Cards list](https://ecgc2.codesandbox.io/) 
 
 1. [HTML for Subheadings and Headings](https://css-tricks.com/html-for-subheadings-and-headings/)
 
