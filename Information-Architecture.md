@@ -57,6 +57,10 @@ It's possibile to search separately for Movies, TV Shows, or People, or perform 
   * Credits
     * Cast
     * Crew
+  * Last episode to air
+  * Next episode to air
+  * Seasons (example: https://www.themoviedb.org/tv/1399-game-of-thrones/seasons )
+    * Episodes
   * Images
   * Videos
   * Reviews
@@ -67,8 +71,6 @@ It's possibile to search separately for Movies, TV Shows, or People, or perform 
   * Episode Groups
   * Content Rating
   * Screened Theatrically
-  * Seasons (example: https://www.themoviedb.org/tv/1399-game-of-thrones/seasons )
-    * Episodes
 
 * People
   * Movie credits
