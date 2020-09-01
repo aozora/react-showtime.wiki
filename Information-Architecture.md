@@ -11,12 +11,14 @@ We have 3 media type that makes the main navigation level on all pages.
 ## Media categories
 Each media has the following categories:
 * Movies
+  * Tranding
   * Upcoming
   * Top Rated
   * Popular
   * Now Playing
   * Latest (just a single medium)
 * TV Shows
+  * Tranding
   * Popular
   * Top Rated
   * On The Air
