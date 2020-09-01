@@ -15,7 +15,7 @@ Each media has the following categories:
   * Top Rated
   * Popular
   * Now Playing
-  * Latest
+  * Latest (just a single medium)
 * TV Shows
   * Popular
   * Top Rated
