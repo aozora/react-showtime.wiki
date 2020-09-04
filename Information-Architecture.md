@@ -76,7 +76,8 @@ It's possibile to search separately for Movies, TV Shows, or People, or perform 
 
 * TV Seasons (example: https://www.themoviedb.org/tv/1399-game-of-thrones/seasons )
   * Episodes
-    * Episode Cast & Crew
+    * Episode Crew
+    * Episode Guest Stars
 
 * People
   * Movie credits
