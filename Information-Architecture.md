@@ -74,6 +74,10 @@ It's possibile to search separately for Movies, TV Shows, or People, or perform 
   * Content Rating
   * Screened Theatrically
 
+* TV Seasons (example: https://www.themoviedb.org/tv/1399-game-of-thrones/seasons )
+  * Episodes
+    * Episode Cast & Crew
+
 * People
   * Movie credits
   * TV credits
