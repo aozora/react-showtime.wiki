@@ -78,6 +78,8 @@ It's possibile to search separately for Movies, TV Shows, or People, or perform 
   * Episodes
     * Episode Crew
     * Episode Guest Stars
+    * Videos
+    * Images
 
 * People
   * Movie credits
